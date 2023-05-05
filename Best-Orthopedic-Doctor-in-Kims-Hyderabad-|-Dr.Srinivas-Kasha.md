@@ -6,7 +6,7 @@ As the leading orthopedic doctor in Secunderabad, Dr. Kasha is dedicated to help
 
 One of the things that sets Dr. Kasha apart from other orthopedic doctors in Hyderabad is his commitment to using the latest technologies and techniques to ensure the best possible outcomes for his patients. From minimally invasive surgeries to advanced imaging technologies, Dr. Kasha employs cutting-edge methods to ensure that his patients receive the most effective care available.
 
-**Pelvic Acetabular Surgery in Hyderabad **
+**Pelvic Acetabular Surgery in Hyderabad**
 
 In addition to being the go-to open fracture surgeon in Hyderabad, Dr. Kasha is also an expert in [pelvic acetabular surgery](https://www.drkasha.com/pelvic-and-acetabular-trauma-fractures-surgeon-in-Hyderabad.html). This specialized form of orthopedic surgery involves treating injuries to the hip and pelvis, which can be some of the most challenging injuries to treat. Dr. Kasha's expertise in this area makes him one of the most sought-after orthopedic surgeons in the region.
 
